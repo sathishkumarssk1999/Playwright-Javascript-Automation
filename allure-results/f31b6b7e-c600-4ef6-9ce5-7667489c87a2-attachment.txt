@@ -1,2 +1,0 @@
-undefined
-test 2 sanity

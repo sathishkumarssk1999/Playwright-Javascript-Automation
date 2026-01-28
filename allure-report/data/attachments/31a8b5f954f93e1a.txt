@@ -1,2 +1,0 @@
-Site Title -  Sauce Labs: Cross Browser Testing, Selenium Testing & Mobile Testing
-Site URL -  https://saucelabs.com/
