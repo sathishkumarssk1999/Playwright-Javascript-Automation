@@ -1,0 +1,12 @@
+[
+    {
+        "username": "Admin",
+        "password": "admin123",
+        "useCase": "positive"
+    },
+    {
+        "username": "invalid",
+        "password": "invalid123",
+        "useCase": "negative"
+    }
+]
