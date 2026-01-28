@@ -8,10 +8,16 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@cucumber/cucumber": "^12.4.0",
     "@playwright/test": "^1.47.2",
-    "@types/node": "^20.11.25"
+    "@types/node": "^20.11.25",
+    "allure-playwright": "^3.3.0"
   },
   "dependencies": {
+    "json-stream-stringify": "^3.1.6",
+    "jsonc": "^2.0.0",
+    "jsonc-parser": "^3.3.1",
+    "play-sound": "^1.1.6",
     "xlsx": "^0.18.5"
   }
 }

@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","7244","saucelabs Demo","chromium","Tue Jun 24 22:49:15 IST 2025","passed","Tue Jun 24 22:49:22 IST 2025","","demo.spec.js","",""

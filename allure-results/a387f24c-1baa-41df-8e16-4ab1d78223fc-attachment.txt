@@ -1,0 +1,2 @@
+/bin/sh: whisper: command not found
+❌ Whisper transcription failed: Command failed: whisper "/Users/grootan/Sathishkumar/Automation Playwright /eleven_audio.mp3" --model base --language en --output_format txt

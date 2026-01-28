@@ -1,0 +1,2 @@
+✅ Audio file validated: tests/AI/eleven_audio.wav (605284 bytes)
+Audio stream active: true

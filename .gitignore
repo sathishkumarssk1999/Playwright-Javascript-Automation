@@ -3,7 +3,11 @@ node_modules/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
-tests/video-sdk.spec.js
 /TestData
 /PageObjects
 /tests-project
+tests/ezto
+tests/AI
+/screenshots
+
+

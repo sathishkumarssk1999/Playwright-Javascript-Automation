@@ -1,0 +1,12 @@
+Test Workflow 1
+Toast message: Workflow Test Workflow 1 already exists
+Test Workflow 2
+Toast message: Workflow Test Workflow 2 already exists
+Test Workflow 3
+Toast message: Workflow Test Workflow 3 already exists
+Test Workflow 4
+Toast message: Workflow Test Workflow 4 already exists
+Test Workflow 5
+Toast message: Workflow Test Workflow 5 already exists
+Test Workflow 6
+Toast message: Workflow has been created

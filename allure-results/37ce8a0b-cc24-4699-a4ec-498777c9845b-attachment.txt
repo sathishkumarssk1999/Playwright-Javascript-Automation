@@ -1,0 +1,5 @@
+{
+  status: 'error',
+  message: 'Tenant with same name already exists',
+  data: null
+}

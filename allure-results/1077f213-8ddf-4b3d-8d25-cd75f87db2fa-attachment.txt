@@ -1,0 +1,1 @@
+/Users/grootan/Sathishkumar/Automation Playwright/tests/Practice/visualTesting.spec.js-snapshots/ss-chromium-darwin does not match, writing actual.
