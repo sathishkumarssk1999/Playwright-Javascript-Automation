@@ -206,7 +206,7 @@ test(" Practice File download ", async ( { page } )  => {
 
 });
 
-test.only(" Handle Multiple Tab ", async ( { page } )  => {
+test(" Handle Multiple Tab ", async ( { page } )  => {
 
   await page.goto("https://testautomationpractice.blogspot.com/")
 

@@ -15,7 +15,7 @@ test("Error Message", async ({ page }) => {
 
 });
 
-test.only("Error Message with builtin locators", async ({ page }) => {
+test("Error Message with builtin locators", async ({ page }) => {
 
     // Navigate to the login page
     await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");

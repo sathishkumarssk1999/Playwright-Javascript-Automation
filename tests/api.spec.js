@@ -1,7 +1,5 @@
 const { test, expect } = require('@playwright/test')
 
-const { name } = require('../../TestData/LoginTestData.json')
-
 const url = "https://cognee-backend.local/api/v1/tenant/create"
 
 test (" Tenant Creation API ", async ({ request }) => {

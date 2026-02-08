@@ -23,7 +23,7 @@ test("Drop Down test", async ({ page }) => {
 
 });
 
-test.only("Drop Down using Alternate Methods", async ({ page }) => {
+test("Drop Down using Alternate Methods", async ({ page }) => {
 
     await page.goto("https://freelance-learn-automation.vercel.app/signup");
 

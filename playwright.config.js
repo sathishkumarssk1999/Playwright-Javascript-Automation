@@ -2,41 +2,28 @@
 const { defineConfig, devices } = require('@playwright/test');
 
 module.exports = defineConfig({
-  workers: 3,
-  fullyParallel: true,
   testDir: './tests',
-  timeout: 200000,
-  expect: {
-    timeout: 200000
-  },
+  workers: 1,
+  timeout: 60000,
+  expect: { timeout: 10000 },
+
   reporter: [
-    // ['html', { outputFolder: 'playwright-html-report', open: 'never' }],
-    ['allure-playwright']
+    ['html', { outputFolder: 'playwright-html-report', open: 'never' }],
   ],
+
   use: {
-    headless: false,
+    headless: process.env.CI ? true : false,
     viewport: { width: 1280, height: 720 },
     ignoreHTTPSErrors: true,
     screenshot: 'only-on-failure',
+    video: 'retain-on-failure',
     trace: 'on-first-retry',
   },
+
   projects: [
     {
       name: 'chromium',
-      use: 
-      { ...devices['Desktop Chrome'],
-      "screenshot": "on",
-      "video":"on",
-      "trace":"on"
-    }
-    },
-    {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
-    },
-    {
-      name: 'webkit',
-      use: { ...devices['Desktop Safari'] },
+      use: { ...devices['Desktop Chrome'] },
     },
   ],
 });

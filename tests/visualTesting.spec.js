@@ -8,7 +8,7 @@ test("To Capture a screenshot", async ({ page }) => {
 
 });
 
-test.only('Visual Testing', async ({ page }) => {
+test('Visual Testing', async ({ page }) => {
 
     await page.goto('https://saucelabs.com/');
     const ss = await page.screenshot();
